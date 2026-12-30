@@ -123,7 +123,7 @@
   const OPINION = /\b(?:I (?:think|feel|believe|like|love|hate|prefer|hope|wish)|in my (?:opinion|view)|should|beautiful|delicious|awesome|boring|ugly)\b/i;
   const HARD_SIGNS = ['number', 'vague-source', 'cause', 'date'];
 
-  const NAVIGATION = /^(?:read more (?:at|on) |follow us (?:for|on) |click here to )/i;
+  const NAVIGATION = /^(?:read more (?:at|on) |follow us (?:for|on) |click here to |share (?:on|via) (?:facebook|twitter|x|linkedin|whatsapp|reddit|pinterest|telegram|email)\b|sign up for (?:our |the )?(?:newsletter|updates|emails)\b|all rights reserved\b)/i;
 
   const api = { RULES, OPINION, HARD_SIGNS, NAVIGATION };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
